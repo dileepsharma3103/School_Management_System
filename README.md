@@ -124,4 +124,4 @@ The keys `greades` and `makes` keep the original spelling so older data files st
 
 ## Author
 
-Built by **<your name>**. Connect with me on [LinkedIn](https://www.linkedin.com/in/<your-profile>).
+Built by **Dileep Kumar Sharma**. Connect with me on [LinkedIn](https://www.linkedin.com/in/dileep-sharma-8a1897442/).
