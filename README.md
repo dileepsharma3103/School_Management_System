@@ -33,8 +33,8 @@ Class names ignore capitalisation, so `10-a` and `10-A` count as the same class.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/dileepsharma3103/School_Management_System.git
+cd School_Management_System
 
 # 2. (Optional) create a virtual environment
 python -m venv venv
