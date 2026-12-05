@@ -1,0 +1,55 @@
+{
+    "student": [
+        {
+            "name": "Dileep",
+            "age": 14,
+            "email": "dileep@gmail.com",
+            "class": "10",
+            "role_no": 1,
+            "greades": [
+                {
+                    "sub": "Hindi",
+                    "makes": 75.0
+                },
+                {
+                    "sub": "English",
+                    "makes": 75.0
+                },
+                {
+                    "sub": "Math",
+                    "makes": 90.0
+                }
+            ]
+        },
+        {
+            "name": "Ramu",
+            "age": 14,
+            "email": "ramu@gmail.com",
+            "class": "9",
+            "role_no": 1,
+            "greades": [
+                {
+                    "sub": "English",
+                    "makes": 60.0
+                },
+                {
+                    "sub": "Hindi",
+                    "makes": 75.0
+                },
+                {
+                    "sub": "Math",
+                    "makes": 100.0
+                }
+            ]
+        }
+    ],
+    "teacher": [
+        {
+            "name": "Raju",
+            "age": 30,
+            "email": "Raju@gmail.com",
+            "id": 1,
+            "sub": "Hindi"
+        }
+    ]
+}
